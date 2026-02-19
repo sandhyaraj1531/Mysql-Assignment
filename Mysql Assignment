@@ -1,0 +1,20 @@
+Create a Database named Employer and Create a Table as Employees.
+create database Employer;
+use Employer;
+create table Employees(
+	EmpID INT,
+    EmpName VARCHAR(50),
+    Age INT,
+    Salary DECIMAL(10,2)
+);
+desc Employees;
+
+Create a Table with constraints applied.
+create table Employee(
+   EmpId int primary key,
+   EmpName varchar(50) not null,
+   Email varchar(20) unique,
+   Age int check (Age>=20),
+   Salary int default(10000.0)  
+);
+desc Employee;
